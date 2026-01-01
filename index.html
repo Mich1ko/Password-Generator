@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pixel Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Pixel Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">PASSWORD GENERATOR</h1>
+
+        <div class="screen">
+            <input 
+                type="text" 
+                id="passwordOutput" 
+                placeholder="PRESS GENERATE"
+                readonly
+            >
+        </div>
+
+        <div class="controls">
+            <div class="option">
+                <label>Password Length</label>
+                <input type="number" id="length" min="6" max="32" value="12">
+            </div>
+
+            <div class="checkboxes">
+                <label><input type="checkbox" checked> Uppercase</label>
+                <label><input type="checkbox" checked> Numbers</label>
+                <label><input type="checkbox"> Symbols</label>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button class="btn generate">GENERATE</button>
+            <button class="btn copy">COPY</button>
+        </div>
+
+        <p class="footer-text">🎮 Pixel Security Mode: ON</p>
+        <p class="watermark">By: Micho</p>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
