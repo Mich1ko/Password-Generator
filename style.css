@@ -26,6 +26,43 @@ body {
         10px 10px 0 #000;
 }
 
+#passwordOutput,
+#passwordSlot {
+    width: 100%;
+    height: 100%;
+    font-family: 'Press Start 2p';
+    font-size: 16px;
+    padding: 12px;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 2px solid #00ff00;
+    background: #000;
+    color: #00ff00;
+    text-align: center;
+    outline: none;
+}
+
+.password-container {
+    position: relative;
+    width: 100%;
+    height: 48px;
+}
+
+#passwordSlot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+    overflow: hidden;
+    height: 48px;
+}
+
+.slot-line {
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+}
+
 .title {
     color: #fde74c;
     font-size: 14px;
